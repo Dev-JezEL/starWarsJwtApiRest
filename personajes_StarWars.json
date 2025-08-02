@@ -1,0 +1,118 @@
+[
+    {
+        "name": "Luke Skywalker",
+        "height": 1.72,
+        "mass": 77.0,
+        "hairColor": "Blond",
+        "gender": "Male",
+        "homeworld": "Tatooine",
+        "dob": "1977-05-25",
+        "img": "luke.jpg",
+        "films": [
+            {
+                "title": "Star Wars: A New Hope",
+                "year": 1977
+            },
+            {
+                "title": "Star Wars: The Empire Strikes Back",
+                "year": 1980
+            }
+        ]
+    },
+    {
+        "name": "Leia Organa",
+        "height": 1.5,
+        "mass": 49.0,
+        "hairColor": "Brown",
+        "gender": "Female",
+        "homeworld": "Alderaan",
+        "dob": "1977-05-25",
+        "img": "leia.jpg",
+        "films": [
+            {
+                "title": "Star Wars: A New Hope",
+                "year": 1977
+            },
+            {
+                "title": "Star Wars: The Empire Strikes Back",
+                "year": 1980
+            }
+        ]
+    },
+    {
+        "name": "Han Solo",
+        "height": 1.8,
+        "mass": 80.0,
+        "hairColor": "Brown",
+        "gender": "Male",
+        "homeworld": "Corellia",
+        "dob": "1977-05-25",
+        "img": "han.jpg",
+        "films": [
+            {
+                "title": "Star Wars: A New Hope",
+                "year": 1977
+            },
+            {
+                "title": "Star Wars: The Empire Strikes Back",
+                "year": 1980
+            }
+        ]
+    },
+    {
+        "name": "Darth Vader",
+        "height": 2.02,
+        "mass": 136.0,
+        "hairColor": "None",
+        "gender": "Male",
+        "homeworld": "Tatooine",
+        "dob": "1977-05-25",
+        "img": "vader.jpg",
+        "films": [
+            {
+                "title": "Star Wars: A New Hope",
+                "year": 1977
+            },
+            {
+                "title": "Star Wars: The Empire Strikes Back",
+                "year": 1980
+            }
+        ]
+    },
+    {
+        "name": "Yoda",
+        "height": 0.66,
+        "mass": 17.0,
+        "hairColor": "White",
+        "gender": "Male",
+        "homeworld": "Unknown",
+        "dob": "1977-05-25",
+        "img": "yoda.jpg",
+        "films": [
+            {
+                "title": "Star Wars: The Empire Strikes Back",
+                "year": 1980
+            }
+        ]
+    },
+    {
+        "name": "Chewbacca",
+        "height": 2.28,
+        "mass": 112.0,
+        "hairColor": "Brown",
+        "gender": "Male",
+        "homeworld": "Kashyyyk",
+        "dob": "1977-05-25",
+        "img": "chewbacca.jpg",
+        "films": [
+            {
+                "title": "Star Wars: A New Hope",
+                "year": 1977
+            },
+            {
+                "title": "Star Wars: The Empire Strikes Back",
+                "year": 1980
+            }
+        ]
+    }
+]
